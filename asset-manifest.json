@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/https://dimavax.github.io/react-30/static/css/main.a16556cf.css",
+    "main.js": "/https://dimavax.github.io/react-30/static/js/main.9e3cb3ea.js",
+    "index.html": "/https://dimavax.github.io/react-30/index.html",
+    "main.a16556cf.css.map": "/https://dimavax.github.io/react-30/static/css/main.a16556cf.css.map",
+    "main.9e3cb3ea.js.map": "/https://dimavax.github.io/react-30/static/js/main.9e3cb3ea.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a16556cf.css",
+    "static/js/main.9e3cb3ea.js"
+  ]
+}
